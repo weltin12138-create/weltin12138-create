@@ -17,6 +17,9 @@
 
 - [工业人形机器人](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/industrial-humanoid-robots)：从工厂验证到规模交付，商用部署与成本回报如何量化？
 
+- [具身智能核心零部件与成本](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/humanoid-components-cost)：零部件采购、验证及自制外购如何影响制造成本。
+- [具身智能模型、训练数据与软件平台](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/embodied-ai-model-data-software)：模型与数据能力如何形成可重复交付和商业收入。
+
 [查看全部公开报告 / Research portfolio](https://github.com/weltin12138-create/industry-research-portfolio)
 
 ## 实习期间的软件项目 · Software projects
