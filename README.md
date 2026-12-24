@@ -6,10 +6,16 @@
 
 我从公司财报、招股书和交易所公告出发，用中英文记录研究结论，并附上可复核的图表、数据和来源。
 
+### 半导体 · Semiconductors
+
 - [国产 AI 加速器](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/china-ai-chips)：客户是否持续采购，芯片交付后的利润和回款如何支撑再投入？
 - [先进封装材料](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/advanced-packaging-materials)：一种材料通过客户验证后，何时能形成持续订单，又何时值得扩产？
 
 - [半导体国产替代](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/semiconductor-substitution)：出口管制如何影响算力差距与国产替代的产业路径？
+
+### [具身智能 · Embodied intelligence](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/industries/embodied-intelligence)
+
+- [工业人形机器人](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/industrial-humanoid-robots)：从工厂验证到规模交付，商用部署与成本回报如何量化？
 
 [查看全部公开报告 / Research portfolio](https://github.com/weltin12138-create/industry-research-portfolio)
 
