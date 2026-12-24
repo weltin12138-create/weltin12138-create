@@ -20,6 +20,11 @@
 - [具身智能核心零部件与成本](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/humanoid-components-cost)：零部件采购、验证及自制外购如何影响制造成本。
 - [具身智能模型、训练数据与软件平台](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/embodied-ai-model-data-software)：模型与数据能力如何形成可重复交付和商业收入。
 
+### [消费电子 · Consumer electronics](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/industries/consumer-electronics)
+
+- [智能手机高端化](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/smartphone-premiumization)：产品组合、销售渠道和成本如何影响盈利能力。
+- [AI PC 换机需求与端侧智能](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/ai-pc-commercialization)：同任务推理经济性与设备溢价如何影响换机需求。
+
 [查看全部公开报告 / Research portfolio](https://github.com/weltin12138-create/industry-research-portfolio)
 
 ## 实习期间的软件项目 · Software projects
