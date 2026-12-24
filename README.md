@@ -1,0 +1,24 @@
+# 邵观奇 · Weltin
+
+我对各行业研究与分析有浓厚兴趣，独立撰写各类行业研究报告，也喜欢把重复的数据收集和信息整理工作做成工具。
+
+## 独立行业研究 · Independent research
+
+我从公司财报、招股书和交易所公告出发，用中英文记录研究结论，并附上可复核的图表、数据和来源。
+
+- [国产 AI 加速器](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/china-ai-chips)：客户是否持续采购，芯片交付后的利润和回款如何支撑再投入？
+- [先进封装材料](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/advanced-packaging-materials)：一种材料通过客户验证后，何时能形成持续订单，又何时值得扩产？
+
+[查看全部公开报告 / Research portfolio](https://github.com/weltin12138-create/industry-research-portfolio)
+
+## 实习期间的软件项目 · Software projects
+
+下面是我在科大讯飞实习期间参与开发的工具。上面的行业报告为个人独立研究。
+
+| 方向 | 项目 |
+| --- | --- |
+| 行情采集与分析 | [市场数据连接器](https://github.com/weltin12138-create/market-data-connectors) · [A 股分析引擎](https://github.com/weltin12138-create/ashare-market-engine) |
+| 移动与对话应用 | [微信行情小程序](https://github.com/weltin12138-create/ashare-mini-program) · [企业微信问答机器人](https://github.com/weltin12138-create/enterprise-chat-market-bot) |
+| 企业信息跟踪 | [竞品动态监测](https://github.com/weltin12138-create/competitor-intelligence-monitor) · [销售线索助手](https://github.com/weltin12138-create/lead-intelligence-assistant) |
+
+**In English:** I am interested in researching and analyzing different industries, and I independently write industry research reports. My independent research is available in Chinese and English, with public sources and downloadable data. The software projects listed separately above grew out of my internship at iFLYTEK.
