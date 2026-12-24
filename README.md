@@ -9,6 +9,8 @@
 - [国产 AI 加速器](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/china-ai-chips)：客户是否持续采购，芯片交付后的利润和回款如何支撑再投入？
 - [先进封装材料](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/advanced-packaging-materials)：一种材料通过客户验证后，何时能形成持续订单，又何时值得扩产？
 
+- [半导体国产替代](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/semiconductor-substitution)：出口管制如何影响算力差距与国产替代的产业路径？
+
 [查看全部公开报告 / Research portfolio](https://github.com/weltin12138-create/industry-research-portfolio)
 
 ## 实习期间的软件项目 · Software projects
