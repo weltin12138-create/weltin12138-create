@@ -25,6 +25,9 @@
 - [智能手机高端化](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/smartphone-premiumization)：产品组合、销售渠道和成本如何影响盈利能力。
 - [AI PC 换机需求与端侧智能](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/ai-pc-commercialization)：同任务推理经济性与设备溢价如何影响换机需求。
 
+- [消费级 AI 智能眼镜](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/ai-smart-glasses)：购买、激活和持续使用如何转化为经营贡献。
+- [折叠屏手机](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/foldable-smartphones)：技术升级、良率、保修及库存如何影响盈利能力。
+
 [查看全部公开报告 / Research portfolio](https://github.com/weltin12138-create/industry-research-portfolio)
 
 ## 实习期间的软件项目 · Software projects
