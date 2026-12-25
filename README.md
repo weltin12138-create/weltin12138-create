@@ -41,7 +41,9 @@
 - [游戏主机与掌机](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/gaming-consoles-platform-economics)：硬件销售、内容发行与订阅服务如何共同贡献收益。
 - [消费电子精密制造](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/consumer-electronics-supply-chain)：客户议价、生产成本与回款周期如何影响供应商。
 
-[查看全部公开报告 / Research portfolio](https://github.com/weltin12138-create/industry-research-portfolio)
+- [公司研究 / Company Research](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/industries/company-research)：覆盖中国大陆、新加坡与跨市场企业研究，提供中英文报告、来源与可编辑模型。
+
+[查看全部公开报告 / Research portfolio](https://github.com/weltin12138-create/industry-research-portfolio) · [在线公司研究 / Browse company research](https://weltin12138-create.github.io/industry-research-portfolio/?industry=company#library)
 
 ## 实习期间的软件项目 · Software projects
 
