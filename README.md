@@ -28,6 +28,13 @@
 - [消费级 AI 智能眼镜](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/ai-smart-glasses)：购买、激活和持续使用如何转化为经营贡献。
 - [折叠屏手机](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/foldable-smartphones)：技术升级、良率、保修及库存如何影响盈利能力。
 
+- [智能穿戴与健康服务](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/smart-wearables-health-services)：健康功能如何影响设备销售与后续订阅。
+- [无线耳机与品牌溢价](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/wireless-earbuds-brand-premium)：功能差异、渠道与售后成本如何影响产品利润。
+- [智能家居与 AIoT](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/smart-home-aiot-commercialization)：设备复购、连接标准与平台服务如何影响商业收入。
+- [扫地机器人全球化](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/robot-vacuum-globalization)：海外渠道、产品成本与库存如何影响经营收益。
+- [游戏主机与掌机](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/gaming-consoles-platform-economics)：硬件销售、内容发行与订阅服务如何共同贡献收益。
+- [消费电子精密制造](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/consumer-electronics-supply-chain)：客户议价、生产成本与回款周期如何影响供应商。
+
 [查看全部公开报告 / Research portfolio](https://github.com/weltin12138-create/industry-research-portfolio)
 
 ## 实习期间的软件项目 · Software projects
