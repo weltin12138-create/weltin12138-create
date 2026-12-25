@@ -13,12 +13,18 @@
 
 - [半导体国产替代](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/semiconductor-substitution)：出口管制如何影响算力差距与国产替代的产业路径？
 
+- [HBM 与先进 DRAM](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/hbm-advanced-dram)：从服务器规格、产出与堆叠良率分析供给约束及实际交付能力。
+- [功率半导体应用经济性](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/power-semiconductors)：对照碳化硅与氮化镓在汽车及电源应用中的设计、成本效率和客户采用。
+
 ### [具身智能 · Embodied intelligence](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/industries/embodied-intelligence)
 
 - [工业人形机器人](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/industrial-humanoid-robots)：从工厂验证到规模交付，商用部署与成本回报如何量化？
 
 - [具身智能核心零部件与成本](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/humanoid-components-cost)：零部件采购、验证及自制外购如何影响制造成本。
 - [具身智能模型、训练数据与软件平台](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/embodied-ai-model-data-software)：模型与数据能力如何形成可重复交付和商业收入。
+
+- [仓储移动机器人部署价值](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/warehouse-mobile-robots)：分解拣选吞吐、车队利用率、包装瓶颈和投资回收期。
+- [柔性工业抓取商业化](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/reports/flexible-industrial-picking)：从抓取成功率、合格吞吐及异常接管推导单件合格交付成本。
 
 ### [消费电子 · Consumer electronics](https://github.com/weltin12138-create/industry-research-portfolio/tree/main/industries/consumer-electronics)
 
